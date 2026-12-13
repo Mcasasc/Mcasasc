@@ -3,7 +3,7 @@
 ---
 
 ### 🚀 Sobre mí
-- 🎓 Actualmente curso el *noveno ciclo de Ingeniería de Sistemas*.  
+- 🎓 Egresada de *Ingeniería de Sistemas*.  
 - 💻 Apasionada por el *análisis de datos* con experiencia en proyectos con **SQL, Python, Excel y Power BI**
 - 🗄️ Conocimientos en *modelado de bases de datos relacionales* y procesos de *ETL y limpieza de datos*.  
 - 🌐 Familiarizada con *tecnologías modernas* como **TypeScript, React, Python**.  
